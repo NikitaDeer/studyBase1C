@@ -40,4 +40,5 @@
   </languages>
   <constants>Constant.ИНН</constants>
   <constants>Constant.НазваниеОрганизации</constants>
+  <constants>Constant.ГенеральныйДиректор</constants>
 </mdclass:Configuration>

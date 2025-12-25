@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="001955ae-56f1-4040-b3bc-1bf9c0b7791f">
+  <producedTypes>
+    <managerType typeId="8cf17f6a-0c14-4712-8d6e-8a7b2551a605" valueTypeId="56e89a61-e594-4369-8b16-4b4b5e841a81"/>
+    <valueManagerType typeId="610200a6-96b0-4baf-b68b-c369d22b0407" valueTypeId="23cc827e-fb1e-46c2-a2c3-665d8ed93e1e"/>
+    <valueKeyType typeId="522fcf9a-2c80-4be6-8b33-c1b0ab68debd" valueTypeId="a575c540-64e7-4964-9568-37b056eb8584"/>
+  </producedTypes>
+  <name>ГенеральныйДиректор</name>
+  <synonym>
+    <key>ru</key>
+    <value>Генеральный директор</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>10</length>
+    </stringQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>
